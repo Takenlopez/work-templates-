@@ -1,0 +1,7 @@
+# Never commit secrets or personal data
+.env
+*.key
+*.pem
+secrets.*
+credentials.*
+.DS_Store
